@@ -1,6 +1,6 @@
 # zig-recast
 
-Ported from recastnavigation 1.6.0 (`9f4ce64`): Recast · Zig 0.17.0 · [status](STATUS.md)
+Ported from recastnavigation 1.6.0 (`9f4ce64`): Recast · Zig 0.17.1 · [status](STATUS.md)
 
 This port is not affiliated with or reviewed by the original authors. Its
 code was written with AI assistance for Farhollow Games, and is only machine
@@ -35,10 +35,10 @@ dependencies beyond the standard library. The original is listed under
 ## Install
 
 ```sh
-zig fetch --save git+https://github.com/farhollowgames/zig-recast#v0.1.4
+zig fetch --save git+https://github.com/farhollowgames/zig-recast#v0.1.5
 ```
 
-`v0.1.4` is the latest release. The package needs Zig 0.17.0.
+`v0.1.5` is the latest release. The package needs Zig 0.17.1.
 
 In `build.zig`:
 
